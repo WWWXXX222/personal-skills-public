@@ -49,6 +49,7 @@ Treat any existing personal vault as a template, not as a data source.
 Never copy:
 
 - `personal-memory/raw-inputs/**`
+- `personal-memory/我的文摘/**` and populated `indexes/digests.json`
 - existing `personal-memory/life/**` concept pages or media
 - populated `personal-memory/indexes/concepts.json`
 - existing `personal-memory/log.md` history
@@ -65,6 +66,7 @@ Create or copy only generic files:
 - empty `personal-memory/indexes/concepts.json`
 - empty `personal-memory/indexes/sources.json`
 - empty `personal-memory/indexes/topics.json`
+- empty `personal-memory/indexes/digests.json` and empty 我的文摘 index/log
 - optional generic `AGENTS.md`
 
 Run a text search after copying to catch leaked private names, dates of birth,
@@ -77,6 +79,9 @@ Create:
 
 ```text
 personal-memory/
+  我的文摘/
+    index.md
+    log.md
   life/
     questions/
     insights/
@@ -107,6 +112,7 @@ personal-memory/
     concepts.json
     sources.json
     topics.json
+    digests.json
   templates/
     concept.md
     source-digest.md
@@ -126,6 +132,9 @@ Initialize `indexes/concepts.json` as:
 ```
 
 Initialize `indexes/sources.json` and `indexes/topics.json` as empty arrays.
+Initialize `indexes/digests.json` as an empty array. For reading tasks, document
+the four-part workflow and approval-gated core promotion from source-digest.md.
+Keep preexisting direct-memory/meeting authorization separate.
 
 ## Optional Perplexity Search Setup
 

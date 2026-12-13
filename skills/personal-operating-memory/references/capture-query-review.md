@@ -33,8 +33,10 @@ evidence. Promote to concepts only recurring patterns, triggers, boundaries,
 effective responses, unanswered questions, decisions, experiments, or actions.
 
 For article, video, report, paper, book, transcript, or reading-note capture,
-read `source-digest.md` and write to `personal-memory/knowledge-catalog/`
-unless the source directly changes personal memory.
+read `source-digest.md`. The four-part reading workflow archives source and
+analysis in `personal-memory/我的文摘/`; core concepts/catalog implications await
+approval of the concrete analysis. This does not add a gate to independently
+authorized direct memory capture or meeting workflows.
 
 ### Raw File Handling
 
@@ -63,6 +65,8 @@ store, or the user explicitly says not to preserve it.
 Process:
 
 1. Read `personal-memory/indexes/concepts.json`.
+   For reading questions also search `indexes/digests.json` and legacy catalog
+   indexes. Preserve proposed/approved status when using prior syntheses.
 2. Search concept titles, summaries, tags, and bodies.
 3. Read the most relevant pages before answering.
 4. Answer with source file references.
@@ -94,6 +98,11 @@ Use updates for changed state:
 
 ## Periodic Review
 
+Keep an ordinary review within its requested scope. For life/career redesign,
+cross-domain review, or recurring capacity/delegation issues, read
+[personal-development-review.md](personal-development-review.md). A request for
+a review does not schedule future reviews or approve its recommendations.
+
 For weekly or monthly review, inspect:
 
 - high-priority questions without next actions
@@ -106,14 +115,24 @@ For weekly or monthly review, inspect:
 - source digests without topic tags
 - repeated claims that deserve a topic map
 - open research questions without follow-up sources
+- judgments contradicted by newer evidence and summaries that omit uncertainty
+- responsibilities needing an owner, authority, scope reduction or closure
+- when relevant, whether delegation recovered time after checking and rework,
+  and whether new commitments displaced something or merely added load
 
-Return a short review with:
+Return the relevant findings from:
 
 - strongest patterns
 - unresolved questions
 - stale decisions or experiments
 - next actions
 - suggested memory cleanup
+
+An open question need not become a task. Include keeping, reducing, handing off
+or stopping work among the options when justified; do not close an obligation
+without evidence or the relevant user decision. Future review dates are proposed
+unless agreed. Follow existing write authorization, update current summaries
+with their uncertainty intact, and preserve the reason for a changed judgment.
 
 ## Response Shape After Writes
 

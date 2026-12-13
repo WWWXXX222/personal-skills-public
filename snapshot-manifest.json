@@ -68,19 +68,29 @@
       "source": "~/.codex/skills/personal-operating-memory",
       "files": [
         {
+          "path": "CHANGELOG.md",
+          "bytes": 1981,
+          "sha256": "b48acd65f0b6d3a7df4ec3710c79d03fba330833d1f8cb7836660dae7362f2a9"
+        },
+        {
           "path": "SKILL.md",
-          "bytes": 9756,
-          "sha256": "8964d7d9a511aa634e0d752f465a0743512a1f852919a61ca8279a1894477229"
+          "bytes": 12984,
+          "sha256": "eb728979a9f2cfe944641b06561351cc4ef747947de281cf7ce382f85928dc3f"
+        },
+        {
+          "path": "VERSION",
+          "bytes": 6,
+          "sha256": "1575e1af4a95f12f70b4ee6a6adce8160953d93ea17dc2611b90883ccc3ad3b8"
         },
         {
           "path": "agents/openai.yaml",
-          "bytes": 410,
-          "sha256": "013b0d36998346ca9c4e1e470388341cf7edb3c8a763872aba743488c5692fb6"
+          "bytes": 415,
+          "sha256": "3160ecc6d73e0d8d67c891f86dd2fd25b61a02697fae8c5f16dd11b38c005621"
         },
         {
           "path": "references/capture-query-review.md",
-          "bytes": 4333,
-          "sha256": "140cf899df5bf44fdc3db7b1c1460f51012b19a301f7430f10b4973c51550a7e"
+          "bytes": 5660,
+          "sha256": "cb6590bff827b7ccf2898b9c81cfcb2b011aabdadd352ab46d48e0ed5980e9ba"
         },
         {
           "path": "references/emotional-relationship-support.md",
@@ -93,26 +103,73 @@
           "sha256": "f34ac4bdbcf682212e1a76a068222a38121842d3827532da11068f6ba7f5bb88"
         },
         {
+          "path": "references/personal-development-review.md",
+          "bytes": 8298,
+          "sha256": "ed401ef17e88c33938fb9333fadabd0417090c7de8e5abee98f48e80a036b38d"
+        },
+        {
           "path": "references/schema.md",
-          "bytes": 6303,
-          "sha256": "b946ee475f24d17fc585e73d05c7213fb5efeedee43bcb2d6e2fbda035e60f2c"
+          "bytes": 9007,
+          "sha256": "4b56caa193014bdbec57d296f5d7f538ea13962c17e5e2b66504b4419c5fd112"
         },
         {
           "path": "references/setup-new-repo.md",
-          "bytes": 6057,
-          "sha256": "a0fae1e24f80b99a536c84a97ab5d9108bcb87091d75cadd28fe3c7a285d008a"
+          "bytes": 6491,
+          "sha256": "68043b2f3f206490792f8a82c6643a005e7303f10b22363ac3c97663ff7b4b4f"
         },
         {
           "path": "references/source-digest.md",
-          "bytes": 5788,
-          "sha256": "ec6d49f18853fd6d106f7dea50c01e5647577279130bc290bcf2c46985efcbc9"
+          "bytes": 6675,
+          "sha256": "b8afc882e656375aa62d67a79c2f6be6a595aa27bb8f04f07b44ef85028e5086"
+        },
+        {
+          "path": "references/video-runtime.md",
+          "bytes": 4052,
+          "sha256": "4e86cdf37f67f7da172370e7d05dc6cc684c7160ef6f0c784d1b8a774e30970f"
+        },
+        {
+          "path": "references/writeback-and-versioning.md",
+          "bytes": 3748,
+          "sha256": "8c5e6b72164c0e28aacb153dfc7a4233235e2e2e63e4b837d0129091014c7141"
+        },
+        {
+          "path": "scripts/capture_source.py",
+          "bytes": 10103,
+          "sha256": "0ce0ac85a921d199a42b0f15c397250f408c81d4a4a9705648c2500955bb978d"
+        },
+        {
+          "path": "scripts/digest_store.py",
+          "bytes": 21475,
+          "sha256": "102489b3a961f0af7f72a4115b5ae6eae733da3fdfbf5740875570999eb13eb9"
         },
         {
           "path": "scripts/perplexity_search.py",
           "bytes": 4499,
           "sha256": "6cdf175647083691e92d4a4925fe4f6b763f09301d4d93d96c96de4e73a2a17f"
+        },
+        {
+          "path": "scripts/video_insight.py",
+          "bytes": 22847,
+          "sha256": "4e2557dcb7de713b2d68c10c1c4c2fbcc0929c1ee4d8f0cafcb1219d4a2ab551"
+        },
+        {
+          "path": "scripts/vision.swift",
+          "bytes": 4940,
+          "sha256": "3a8f09aca4983048acb2b294679222103bd5459930c5057648655cfd191fa3d6"
+        },
+        {
+          "path": "tests/test_digest_workflow.py",
+          "bytes": 9996,
+          "sha256": "0cd3d9fc5a96c8f1be3213f662bb930104e0748817ca60d328fb52f1e821718a"
+        },
+        {
+          "path": "tests/test_video_insight.py",
+          "bytes": 3489,
+          "sha256": "a07731864a29bde48be7dc6bda9a34b56472ed06e0bb934624b1ba2b0c53f4b6"
         }
-      ]
+      ],
+      "version": "1.1.0",
+      "updated_on": "2026-12-13"
     },
     {
       "name": "goutoujunshi",
@@ -590,6 +647,6 @@
       "updated_on": "2026-10-05"
     }
   ],
-  "updated_at": "2026-10-05",
-  "sanitized_on": "2026-10-14"
+  "updated_at": "2026-12-13T22:46:54.689059+00:00",
+  "sanitized_on": "2026-12-13"
 }

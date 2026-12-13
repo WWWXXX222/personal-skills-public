@@ -1,4 +1,4 @@
 interface:
   display_name: "Personal Operating Memory"
-  short_description: "Personal memory, source digests, emotional support, and research"
-  default_prompt: "Use $personal-operating-memory to initialize, capture, query, review, research, ingest source digests into an OKF-style knowledge catalog, or provide warm user-prioritized emotional relationship support without storing private facts in the skill."
+  short_description: "个人记忆、四段式文摘与阶段复盘：检验证据、更新判断、明确责任与生活空间"
+  default_prompt: "使用 $personal-operating-memory，结合相关历史处理我的问题，区分事实、推断和选择；若是阶段复盘，检查旧假设、责任与容量，并按本次授权说明实际写回状态。"

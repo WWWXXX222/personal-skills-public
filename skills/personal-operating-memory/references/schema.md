@@ -11,6 +11,12 @@ questions, experiments, and next actions without replaying old chats.
 
 ```text
 personal-memory/
+  我的文摘/
+    index.md
+    log.md
+    <source-id>/
+      manifest.json
+      revisions/
   life/
     questions/
     insights/
@@ -36,6 +42,7 @@ personal-memory/
     questions/
     topics/
   indexes/
+    digests.json
   templates/
   CHATBOT.md
   SCHEMA.md
@@ -57,6 +64,16 @@ layer and may be updated as understanding changes.
 knowledge. Use it for articles, videos, reports, papers, books, transcripts,
 claims, reusable ideas, research questions, and topic maps. Each non-reserved
 markdown file should have YAML frontmatter with a `type` field.
+
+New four-part reading tasks use `我的文摘/` for source/transcript, content
+analysis, proposed database synthesis and actual writeback status. Legacy
+catalog/raw-input paths remain valid; do not migrate them automatically.
+Reading-derived core analysis enters `life/` or the appropriate company vault
+only after approval of the specific version and changes. Source content remains
+in the reading archive and is linked from approved core concepts.
+
+`indexes/digests.json` separately indexes latest reading revisions and their
+approval status; see `source-digest.md` and `writeback-and-versioning.md`.
 
 `indexes/concepts.json` is generated from life concept frontmatter.
 `indexes/sources.json` and `indexes/topics.json` are generated from the
@@ -87,6 +104,35 @@ summary: "连续几次复盘显示，突然的负面反馈比具体问题本身�
 ```
 
 Use simple YAML: scalar values and one-line arrays. Keep IDs stable.
+
+## Judgment And Commitment Semantics
+
+Keep existing frontmatter fields, types and statuses. Optional details below
+belong in the body, not new required columns or a second task database.
+
+- Distinguish sourced facts, third-party reports, agent inference, user choices
+  and unaccepted proposals. Include source/observation dates; `updated` records
+  a file revision and does not make an old observation current.
+- Keep the current view concise. When judgment changes, retain a dated reason,
+  supporting/counterevidence and links to earlier sources or versions. Avoid
+  repeatedly appending duplicate analysis. No bulk migration is implied.
+- `summary` and generated indexes must retain material qualifiers such as
+  unconfirmed, historical or proposed; appearing in an index is not approval.
+- A saved proposal can remain a Question or an explicitly proposed Experiment
+  using an existing status such as `open`. Only a real user choice supports a
+  Decision. A handoff is not `done` until the agreed result is evidenced.
+- For substantive commitments or tests, record capacity cost and what is
+  reduced/replaced when known; for delegation, record result, owner acceptance,
+  authority/resources, acceptance evidence and exceptions when relevant. For
+  experiments, add baseline, prediction and review/stop trigger. Unknown values
+  remain unknown, not invented owners, dates, budgets or approvals.
+- Use existing areas with tags for creation, autonomy, learning or delegation.
+  Do not add personality scores, compulsory life metrics or new concept types.
+
+Rule updates change future handling; they do not adopt past suggestions, rewrite
+raw inputs, retire existing obligations or start automations. Read
+[personal-development-review.md](personal-development-review.md) for the
+conditional review workflow and writeback mapping.
 
 ## Concept Types
 
@@ -231,3 +277,6 @@ Create empty `sources.json` and `topics.json` as:
 ```json
 []
 ```
+
+Create `digests.json` as an empty array too. Never treat a proposed reading
+synthesis as an approved decision solely because it appears in a search index.

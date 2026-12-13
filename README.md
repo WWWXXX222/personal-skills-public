@@ -5,10 +5,33 @@
 | Skill | 内容 | 文件数 |
 | --- | --- | ---: |
 | [company-operating-memory](skills/company-operating-memory/README.md) | 公司经营记忆：整理会议、客户反馈、证据、决策与待办，支持查询、复盘、交接和独立初始化 | 9 |
-| [personal-operating-memory](skills/personal-operating-memory/SKILL.md) | 个人记忆与知识目录：沉淀工作、生活和阅读资料，关联来源、洞见、决定及行动 | 9 |
+| [personal-operating-memory](skills/personal-operating-memory/SKILL.md) | 个人记忆、四段式文摘与按需全局复盘：证据、责任、委托及生活空间 | 20 |
 | [multi-agent-iterate](skills/multi-agent-iterate/README.md) | 通用多 agent 自主迭代：结构挑战、独立提案、分工、证据评审及文档/代码验收 | 11 |
 | [company-okr-iterate](skills/company-okr-iterate/SKILL.md) | 公司级 OKR 自主迭代：独立提案、证据评审、有限轮次修订及结构检查 | 11 |
 | [goutoujunshi](skills/goutoujunshi/SKILL.md) | 狗头军师：关系分析、情绪支持、沟通话术与行动建议，保留本地定制和原许可证 | 68 |
+
+## Personal Operating Memory：文摘与按需复盘
+
+当前版本 **1.1.0**。支持个人记忆的捕获、查询、维护，以及 URL、视频、文案和本地材料的四段式文摘。
+
+```text
+使用 $personal-operating-memory 分析这个链接，结合我的数据库，归档到我的文摘。
+```
+
+文摘交付原文/转写与链接、内容分析、数据库综合和实际写回状态。来源与分析进入独立“我的文摘”；综合判断先作为待确认稿，用户批准具体版本及条目后才更新核心库。既有会议和直接记忆捕获授权保持。
+
+```text
+使用 $personal-operating-memory 复盘最近两周，找出需要修正的假设，
+以及值得停止、缩小或委托的工作。说明证据和取舍，先不要写数据库。
+```
+
+1.1.0 新增按需人生/职业和阶段复盘：核对旧假设与反证，区分执行、证据和授权缺口，检查新承诺的容量成本，并以完整结果和实际减负验证委托。创作、家庭与休息由用户选择，不强制商业化或评分。普通问答/会议保持原范围；规则更新不采纳旧建议、不启动定时任务，也不迁移历史数据库。
+
+安装完整的 `skills/personal-operating-memory/`。视频处理器内置于主技能；本地依赖与模型安装见 [运行环境说明](skills/personal-operating-memory/references/video-runtime.md)。API 密钥由使用者在本地配置，不包含在仓库中。
+
+沿用现有概念类型、字段和状态。版本可通过 [VERSION](skills/personal-operating-memory/VERSION)、[CHANGELOG](skills/personal-operating-memory/CHANGELOG.md)、`personal-operating-memory-v1.1.0` 标签及快照校验清单追踪。公开包仅包含通用工作流、处理脚本和合成测试，不包含用户数据库或私有分析；设备路径使用通用安装路径。
+
+维护验证：`python3 -B -m unittest discover -s skills/personal-operating-memory/tests -p 'test_*.py' -v`。测试在隔离的合成资料中运行，不修改真实核心库。
 
 ## 公司经营记忆：分享给同事
 
